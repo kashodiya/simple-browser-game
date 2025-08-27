@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://c8b42re2ncp8v"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_8yvnj"]
+[ext_resource type="PackedScene" uid="uid://c0vfq5syec7k1" path="res://player.tscn" id="2_iqnvr"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_8yvnj")
+
+[node name="Player" parent="." instance=ExtResource("2_iqnvr")]
+position = Vector2(400, 300)
+
+[node name="ScoreLabel" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 46.0
+text = "Score: 0"
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

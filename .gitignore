@@ -1,0 +1,22 @@
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+server.log
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Browser screenshots
+.browser_screenshots/
